@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+  --page: #0b0c0d;
+  --surface: #151615;
+  --surface-2: #1d1e1c;
+  --ink: #f0efec;
+  --ink-2: #c3c2b7;
+  --muted: #898781;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --hair: rgba(255, 255, 255, 0.10);
+  --accent: #3987e5;
+  --ours-2: #2db7a6;
+  --negative: #e66767;
+  --midpoint: #383835;
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --font:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  --radius: 2px;
+  --topbar-h: 112px;
+}
